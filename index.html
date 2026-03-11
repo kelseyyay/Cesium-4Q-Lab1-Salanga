@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Checkout Calculator</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="Kelsey">
+</head>
+
+<body>
+
+    <form name="data-form" action="checkout.html" onsubmit="return validateForm();">
+
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" required>
+        <br><br>
+
+        <label for="pen">Pens (Php10):</label>
+        <input type="number" name="pen" id="pen" required min="0">
+        <br><br>
+
+        <label for="calculator">Calculators (Php500):</label>
+        <input type="number" name="calculator" id="calculator" required min="0">
+        <br><br>
+
+        <label for="money">Money you have for payment:</label>
+        <input type="number" name="money" id="money" required min="0">
+        <br><br>
+
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+
+
+    </form>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
